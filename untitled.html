@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>💖 Cinematic Love Story</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#000,#1a001f);
+color:white;
+text-align:center;
+}
+
+.screen{display:none;padding-top:60px;}
+.active{display:block;}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff006e;
+color:white;
+margin:10px;
+font-size:18px;
+cursor:pointer;
+box-shadow:0 0 20px #ff006e;
+}
+
+button:hover{
+transform:scale(1.1);
+transition:0.3s;
+}
+
+video{
+width:280px;
+margin:10px;
+border-radius:12px;
+box-shadow:0 0 25px #ff4d6d;
+}
+
+h1,h2{color:#ff4d6d;}
+
+.heart{
+font-size:60px;
+animation: pulse 1s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SCREEN 1 -->
+<div id="s1" class="screen active">
+<h1>💖 A Love Story Begins</h1>
+<p>Do you love me?</p>
+<button onclick="next1()">Yes</button>
+<button>No</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="s2" class="screen">
+<h2>💞 I knew it...</h2>
+<div class="heart">❤️</div>
+<button onclick="next2()">Next Memory</button>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="s3" class="screen">
+<h2>🎬 Our Memory Story</h2>
+
+<video controls><source src="1000173372.mp4"></video>
+<video controls><source src="1000173373.mp4"></video>
+<video controls><source src="1000173363.mp4"></video>
+<video controls><source src="1000168586.mp4"></video>
+<video controls><source src="1000158898.mp4"></video>
+<video controls><source src="1000173313.mp4"></video>
+<video controls><source src="1000157752.mp4"></video>
+<video controls><source src="1000173328.mp4"></video>
+
+</div>
+
+<script>
+function next1(){
+document.getElementById("s1").classList.remove("active");
+document.getElementById("s2").classList.add("active");
+}
+
+function next2(){
+document.getElementById("s2").classList.remove("active");
+document.getElementById("s3").classList.add("active");
+}
+</script>
+
+</body>
+</html>
